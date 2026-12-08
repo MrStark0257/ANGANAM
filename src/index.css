@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme {
+  --color-sandstone: #F6EFE4;
+  --color-khadi: #FBF7F0;
+  --color-indigo: #131B24;
+  --color-rosewood: #1D2630;
+  --color-terracotta: #B84226;
+  --color-brass: #C88A2B;
+  --color-emerald: #2E5A44;
+  --color-ink: #1C1917;
+  --color-muted-ink: #57524C;
+  --color-ivory-muted: #D5CBB8;
+
+  --font-display: "Rozha One", "Eczar", Georgia, serif;
+  --font-serif: "Eczar", Georgia, serif;
+  --font-sans: "Satoshi", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Azeret Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-sandstone);
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: rgba(184, 66, 38, 0.35) transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: #EFE6D6;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: rgba(184, 66, 38, 0.4);
+    border-radius: 999px;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(184, 66, 38, 0.7);
+  }
+
+  :focus-visible {
+    outline: 2px solid #C88A2B;
+    outline-offset: 2px;
+  }
+}
+
+/* Traditional Indian Jaali geometric lattice backdrop (subtle architectural texture) */
+.bg-jaali-light {
+  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C88A2B' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M28 4L52 28L28 52L4 28Z'/%3E%3Ccircle cx='28' cy='28' r='8'/%3E%3Cpath d='M0 0L14 14M56 0L42 14M0 56L14 42M56 56L42 42'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.bg-jaali-dark {
+  background-image: url("data:image/svg+xml,%3Csvg width='56' height='56' viewBox='0 0 56 56' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23C88A2B' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M28 4L52 28L28 52L4 28Z'/%3E%3Ccircle cx='28' cy='28' r='7'/%3E%3Cpath d='M0 0L14 14M56 0L42 14M0 56L14 42M56 56L42 42'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Chhapai block-print hairline divider */
+.divider-chhapai {
+  height: 12px;
+  width: 100%;
+  background-image: url("data:image/svg+xml,%3Csvg width='40' height='12' viewBox='0 0 40 12' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 6H12M28 6H40M20 1L25 6L20 11L15 6Z' fill='none' stroke='%23C88A2B' stroke-opacity='0.55' stroke-width='1.1'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Jharokha subtle arch frame helper */
+.arch-jharokha {
+  border-top-left-radius: 999px;
+  border-top-right-radius: 999px;
+}
+
+@keyframes anganamMarquee {
+  0% {
+    transform: translate3d(0, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.animate-anganam-marquee {
+  animation: anganamMarquee 36s linear infinite;
+}
+
+.animate-anganam-marquee:hover,
+.animate-anganam-marquee.is-paused {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-anganam-marquee {
+    animation: none;
+  }
+}
