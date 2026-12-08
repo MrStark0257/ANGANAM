@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/ANGANAM/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ĀNGANAM (आंगनम्) — Heritage Indian Courtyard Kitchen & Regional Rasoi</title>
+    <meta
+      name="description"
+      content="Explore regional Indian kitchens across 18 culinary categories—from Rajasthani Dal Baati and Gujarati Thalis to Hyderabadi Dum Biryani, Kerala Seafood, and live Courtyard Chaat."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Azeret+Mono:wght@400;500;600&family=Eczar:wght@500;600;700&family=Rozha+One&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="/ANGANAM/assets/index-DCrvMRbe.js"></script>
+    <link rel="stylesheet" crossorigin href="/ANGANAM/assets/index-RwJdn1S0.css">
+  </head>
+  <body class="bg-sandstone text-ink antialiased selection:bg-terracotta/20 selection:text-ink">
+    <!--
+    THESIS: ĀNGANAM turns an all-India regional kitchen into an architectural courtyard rather than a dark-gold curry cliché or red-yellow promo scroll.
+    OWN-WORLD: Udaipur Sandstone (#F6EFE4), Handloom Khadi (#FBF7F0), Royal Neel Indigo (#131B24), Geru Terracotta (#B84226), Kansa Brass (#C88A2B), Kari-Patta Emerald (#2E5A44), Rozha One + Eczar + Satoshi + Azeret Mono.
+    STORY: Diners taste India's regional breadth, inspect spices and vessels, compose custom Kansa brass or banana-leaf thalis, order online, and reserve specific courtyard tables.
+    FIRST VIEWPORT: Split Neel Indigo hero with Rozha One headline, live service badge, flavor balance, and interactive Rotating Brass Tasting Compass.
+    FORM: Multi-route flagship architecture (/ /menu /thali-builder /order /reserve /heritage) with persistent slide-over Table Ticket drawer.
+    FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance.
+    -->
+    <div id="root"></div>
+    <script>
+      (function () {
+        var params = new URLSearchParams(window.location.search);
+        var p = params.get('p');
+        if (p && p.startsWith('/')) {
+          var q = params.get('q');
+          var base = window.location.pathname.replace(/\/$/, '');
+          window.history.replaceState(
+            null,
+            '',
+            base + p + (q ? '?' + q : '') + window.location.hash
+          );
+        }
+      })();
+    </script>
+  </body>
+</html>

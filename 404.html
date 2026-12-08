@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>ĀNGANAM (आंगनम्)</title>
+    <script>
+      (function () {
+        var l = window.location;
+        var pathSegments = l.pathname.indexOf('/ANGANAM') === 0 ? 1 : 0;
+        var base = pathSegments > 0 ? '/' + l.pathname.split('/')[1] : '';
+        var route = l.pathname.slice(base.length) || '/';
+        l.replace(
+          l.protocol +
+            '//' +
+            l.hostname +
+            (l.port ? ':' + l.port : '') +
+            base +
+            '/?p=' +
+            encodeURIComponent(route) +
+            (l.search ? '&q=' + encodeURIComponent(l.search.slice(1)) : '') +
+            l.hash
+        );
+      })();
+    </script>
+  </head>
+  <body></body>
+</html>
